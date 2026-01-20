@@ -1,21 +1,12 @@
 name: cicd pipeline
 on: push
 
-
-
-tasks:
-build-test-deploy:
+jobs:
+  build-test-deploy:
     runs-on: ubuntu-latest
-       
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v3
 
-set1:
-       - name: build 
-         run: echo "build has been successfully done"
-     
-set2:
-       - name: test
-         run: echo "test has been done"
-
-Set 3:
-       - name: deploy
-         run: echo :Deployment is done"
+      - name: Build
+        run: echo "Build has been successfully done"
