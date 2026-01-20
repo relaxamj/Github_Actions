@@ -1,10 +1,6 @@
 name: cicd pipeline
-on:
-push:
-  branches: [main]
+on: push
 
-pull:
-  branches: [main]
 
 
 tasks:
